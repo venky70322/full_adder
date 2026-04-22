@@ -1,4 +1,4 @@
-note: full adder ci
+name: Full Adder CI
 on: push
 jobs:
   test:
